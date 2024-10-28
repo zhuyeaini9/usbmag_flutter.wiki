@@ -1,0 +1,20 @@
+## 介绍：
+## 下载：
+
+## 从源码构建：
+1. 下载Flutter SDK，添加flutter到环境变量，具体参考 [https://docs.flutter.dev/get-started/install](https://docs.flutter.dev/get-started/install)
+2. 下载源代码，假设放在目录c:/code/下面：
+
+![image](https://github.com/user-attachments/assets/3663f708-a29f-4282-83b8-390a649ed91a)
+
+3. 配置VSCode作为flutter代码编辑器，具体可参考[VSCode](https://docs.flutter.dev/get-started/install/windows/desktop#configure-a-text-editor-or-ide)
+4. 使用VSCode打开目录C:\Code\usbmag_flutter\usbmag_app
+
+![image](https://github.com/user-attachments/assets/06462194-256e-4041-ab69-ff351e65f208)
+
+5. 在VSCode终端中，输入 flutter run -d windows 构建和运行程序。
+
+![image](https://github.com/user-attachments/assets/f7dfe116-b902-4c70-9852-f6f72db50c5c)
+
+
+
