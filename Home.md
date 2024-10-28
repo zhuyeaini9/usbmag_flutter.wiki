@@ -1,6 +1,8 @@
 ## 介绍：
+USB磁强计是用于测量探针尖端附近磁场的产品，[产品介绍](https://www.dowaytech.com/sensor/usb_magnetometer.html)
+本软件是该产品的配套GUI软件。
 ## 下载：
-
+https://github.com/zhuyeaini9/usbmag_flutter/releases
 ## 从源码构建：
 源码使用flutter编写，支持跨平台Windows/Linux/MacOS/Android，下面以Windows平台作为例子，其他平台类似。
 1. 下载Flutter SDK，添加flutter到环境变量，具体参考 [https://docs.flutter.dev/get-started/install](https://docs.flutter.dev/get-started/install)
