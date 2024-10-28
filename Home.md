@@ -2,6 +2,7 @@
 ## 下载：
 
 ## 从源码构建：
+源码使用flutter编写，支持跨平台Windows/Linux/MacOS/Android，下面以Windows平台作为例子，其他平台类似。
 1. 下载Flutter SDK，添加flutter到环境变量，具体参考 [https://docs.flutter.dev/get-started/install](https://docs.flutter.dev/get-started/install)
 2. 下载源代码，假设放在目录c:/code/下面：
 
