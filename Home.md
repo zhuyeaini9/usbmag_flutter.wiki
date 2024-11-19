@@ -32,6 +32,7 @@ UI分为四个部分：
 2. 校准
 3. 命令
 4. 配置
+
 代码在**C:\Code\usbmag_flutter\usbmag_common\lib\usbmag_common.dart**中。
 
 #### 主面板：
