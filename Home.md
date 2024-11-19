@@ -34,7 +34,7 @@ UI分为四个部分：
 4. 配置
 代码在**C:\Code\usbmag_flutter\usbmag_common\lib\usbmag_common.dart**中。
 
-### 主面板：
+#### 主面板：
 在**getMainPanel**函数中，构建主面板UI，可以在这里修改主面板的UI
 ![image](https://github.com/user-attachments/assets/d4ed76a7-c791-457a-9f11-ca7f803a65c5)
 
