@@ -66,7 +66,7 @@ UI分为四个部分：
 #### 发送数据
 函数sendMsg处理相关逻辑。
 #### 处理返回数据：
-在调打开串口函数openDevice中，会调用串口的listen函数来处理返回数据：
+在打开串口函数openDevice中，会调用串口的listen函数来处理返回数据：
 ![image](https://github.com/user-attachments/assets/251c62cb-6b5f-40db-b02f-149efa74ed18)
 
 其中函数checkSingle，handleRcData，handleVcData，handleCmdData的具体实现
