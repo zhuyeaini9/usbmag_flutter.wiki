@@ -26,19 +26,35 @@ https://github.com/zhuyeaini9/usbmag_flutter/releases
     ![image](https://github.com/user-attachments/assets/7a3ec5f2-33fc-42af-9891-864591cde8d9)
 
 ## 修改源码：
-### UI
+### UI界面
 UI分为四个部分：
-主面板：
+1. 主面板
+2. 校准
+3. 命令
+4. 配置
+代码在**C:\Code\usbmag_flutter\usbmag_common\lib\usbmag_common.dart**中。
+
+### 主面板：
+在**getMainPanel**函数中，构建主面板UI，可以在这里修改主面板的UI
 ![image](https://github.com/user-attachments/assets/d4ed76a7-c791-457a-9f11-ca7f803a65c5)
 
-校准：
+### 校准：
+在**getCalibratePanel**函数中，构建校准UI，可以在这里修改校准的UI
 ![image](https://github.com/user-attachments/assets/536a3e95-0a53-40b7-9c41-4229f4b9ace0)
 
-命令：
+### 命令：
+在**getCmdPanel**函数中，构建命令UI，可以在这里修改命令的UI
 ![image](https://github.com/user-attachments/assets/c9d453b2-68dd-464c-aa26-1423258918d4)
 
-配置：
+### 配置：
+在**getConfigPanel**函数中，构建配置UI，可以在这里修改配置的UI
 ![image](https://github.com/user-attachments/assets/5b0e7b54-2158-42c1-94c0-c672e58021f8)
 
+### 串口逻辑
+1. 打开串口
+2. 关闭串口
+3. 发送数据
+4. 处理返回数据
+### 打开串口：
 
 
