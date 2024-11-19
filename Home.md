@@ -1,5 +1,5 @@
 ## 介绍：
-USB磁强计是用于测量探针尖端附近磁场的产品，[产品介绍](https://www.dowaytech.com/sensor/usb_magnetometer.html)
+USB磁强计是用于测量探针尖端附近磁场强度的产品，[产品介绍](https://www.dowaytech.com/sensor/usb_magnetometer.html)
 
 本软件是该产品的配套简化版GUI软件。
 ## 下载：
