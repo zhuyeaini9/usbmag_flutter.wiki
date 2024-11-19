@@ -26,7 +26,19 @@ https://github.com/zhuyeaini9/usbmag_flutter/releases
     ![image](https://github.com/user-attachments/assets/7a3ec5f2-33fc-42af-9891-864591cde8d9)
 
 ## 修改源码：
-程序的GUI代码在C:\Code\usbmag_flutter\usbmag_common\lib\usbmag_common.dart中，
+### UI
+UI分为四个部分：
+主面板：
+![image](https://github.com/user-attachments/assets/d4ed76a7-c791-457a-9f11-ca7f803a65c5)
+
+校准：
+![image](https://github.com/user-attachments/assets/536a3e95-0a53-40b7-9c41-4229f4b9ace0)
+
+命令：
+![image](https://github.com/user-attachments/assets/c9d453b2-68dd-464c-aa26-1423258918d4)
+
+配置：
+![image](https://github.com/user-attachments/assets/5b0e7b54-2158-42c1-94c0-c672e58021f8)
 
 
 
