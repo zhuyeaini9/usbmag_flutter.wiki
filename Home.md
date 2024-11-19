@@ -71,10 +71,15 @@ UI分为四个部分：
 
 其中函数checkSingle，handleRcData，handleVcData，handleCmdData的具体实现
 可以在C:\Code\usbmag_flutter\usbmag_common\lib\usbmag_common.dart找到。
+
 **checkSingle**是用来检测单轴或三轴磁力计。
+
 **handleRcData**是处理主面板界面返回的磁场数据。
+
 **handleVcData**是处理校准界面返回的校准数据。
+
 **handleCmdData**是处理命令界面返回的数据。
+
 可以在这些地方修改相关的应用逻辑。
 
 
