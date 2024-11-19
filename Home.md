@@ -25,6 +25,8 @@ https://github.com/zhuyeaini9/usbmag_flutter/releases
         
     ![image](https://github.com/user-attachments/assets/7a3ec5f2-33fc-42af-9891-864591cde8d9)
 
+## 修改源码：
+程序的GUI代码在C:\Code\usbmag_flutter\usbmag_common\lib\usbmag_common.dart中，
 
 
 
