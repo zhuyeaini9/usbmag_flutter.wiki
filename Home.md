@@ -6,6 +6,7 @@ USB磁强计是用于测量探针尖端附近磁场的产品，[产品介绍](ht
 https://github.com/zhuyeaini9/usbmag_flutter/releases
 ## 从源码构建：
 源码使用flutter编写，支持跨平台Windows/Linux/MacOS/Android，下面以Windows平台作为例子，其他平台类似。
+树莓派(Raspberry Pi)安装Flutter可以参考：[https://snapcraft.io/install/flutter/raspbian](https://snapcraft.io/install/flutter/raspbian)
 1. 下载Flutter SDK，添加flutter到环境变量，具体参考 [https://docs.flutter.dev/get-started/install](https://docs.flutter.dev/get-started/install)
 2. 下载本仓库源代码，假设放在目录c:/code/下面：
 
